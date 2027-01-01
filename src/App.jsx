@@ -65,7 +65,7 @@ return (
 </div>
     {loading && <p>Loading....</p>}
 
-    {error && <p>{error}</p>}
+  
 
     <div className="grid grid-cols-2 md:grid-cols-4 gap-5">
       {movie.map((movie) => (
